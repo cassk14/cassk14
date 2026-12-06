@@ -1,0 +1,40 @@
+cassk14 – Social-Media-Website
+
+Dateien:
+- index.html
+- assets/cassk14-avatar.webp
+
+Lokal testen:
+1. Beide Dateien/Ordner zusammen in einem Ordner lassen.
+2. index.html im Browser öffnen.
+
+Kostenlos online stellen (GitHub Pages):
+1. Kostenloses Konto auf https://github.com/ erstellen oder anmelden.
+2. Ein neues öffentliches Repository erstellen, z. B. "cassk14".
+3. index.html und den Ordner assets samt Bild hochladen (nicht nur index.html).
+4. Im Repository Settings > Pages öffnen.
+5. Bei "Build and deployment" als Quelle "Deploy from a branch" wählen.
+6. Branch "main" und Ordner "/ (root)" wählen und speichern.
+7. Nach der Veröffentlichung findest du die Adresse unter Settings > Pages.
+   Sie sieht ungefähr so aus: https://DEIN-GITHUB-NAME.github.io/cassk14/
+
+Hinweis:
+- GitHub Pages ist für diese statische Website kostenlos.
+- Der kostenlose Link verwendet github.io. Eine eigene .de-Domain kostet üblicherweise extra.
+- Discord führt zum angegebenen Einladungslink.
+
+cassk14
+Find me on social media
+
+Instagram
+@cassk14clips
+↗
+
+Discord
+Join my server
+↗
+
+YouTube
+@cassk14
+↗
+© 2026 cassk14
